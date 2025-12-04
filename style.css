@@ -1,0 +1,70 @@
+:root {
+    /* Palet Warna Neon - Berbeda dari Tic Tac Toe */
+    --bg-color: #0d001a;       /* Dark Deep Purple */
+    --wall-color: #b026ff;     /* Neon Purple */
+    --pacman-color: #ffd700;   /* Gold/Yellow */
+    --dot-color: #00ffff;      /* Cyan */
+    --ghost-red: #ff0055;
+    --ghost-blue: #0099ff;
+    --text-color: #e0e0e0;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+.game-container {
+    text-align: center;
+}
+
+h1 {
+    text-shadow: 0 0 10px var(--wall-color);
+    margin-bottom: 10px;
+}
+
+canvas {
+    background-color: #000;
+    border: 3px solid var(--wall-color);
+    box-shadow: 0 0 20px var(--wall-color);
+    border-radius: 5px;
+    display: block;
+    margin: 0 auto;
+}
+
+.score-board {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: var(--dot-color);
+}
+
+.instructions {
+    font-size: 0.8rem;
+    opacity: 0.7;
+    margin-top: 10px;
+}
+
+.restart-btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: transparent;
+    border: 2px solid var(--pacman-color);
+    color: var(--pacman-color);
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.restart-btn:hover {
+    background: var(--pacman-color);
+    color: var(--bg-color);
+    box-shadow: 0 0 15px var(--pacman-color);
+}
